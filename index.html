@@ -216,9 +216,11 @@ function changePlayerCount(value) {
     const desired=Number(value);
 
     while(players.length<desired) {
+        const newNumber=players.length+2;
+
         players.push({
             id:nextPlayerId++,
-            name:"Player "+players.length
+            name:"Player "+newNumber
         });
     }
 
